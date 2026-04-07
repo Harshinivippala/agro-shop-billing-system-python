@@ -17,3 +17,11 @@ This is a Python-based billing application for pesticides and fertilizers shop.
 
 ## Author
 Vippala Harshini
+
+
+
+## Sample Output
+Customer: Ramesh
+Urea x 2 = 540
+GST: 5%
+Final Amount: 567
